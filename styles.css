@@ -5,20 +5,20 @@
    ========================================================================== */
 
 :root {
-  /* Color Tokens */
-  --bg: #faf7f3;
-  --bg-subtle: #f2ece4;
+  /* Color Tokens — Matched to Washed Charcoal Tee & Warm Sand */
+  --bg: #f8f5f0;
+  --bg-subtle: #eee8de;
   --surface: #ffffff;
-  --surface-warm: #f6f1eb;
-  --choco-deep: #1f1410;
-  --choco-primary: #3b231b;
-  --choco-mid: #533328;
-  --choco-tint: rgba(59, 35, 27, 0.08);
-  --ink: #1a1411;
-  --ink-secondary: #5e534c;
-  --ink-muted: #84776e;
-  --line: #e4dcd3;
-  --line-strong: #cfc4b8;
+  --surface-warm: #f4efe7;
+  --choco-deep: #1e1e20;
+  --choco-primary: #2f2f32;
+  --choco-mid: #4a4844;
+  --choco-tint: rgba(30, 30, 32, 0.08);
+  --ink: #19191a;
+  --ink-secondary: #595550;
+  --ink-muted: #7f7971;
+  --line: #e2dbd0;
+  --line-strong: #cbc2b4;
   --accent-success: #1f6b47;
   --accent-success-bg: #ebf5ef;
   --accent-error: #a62b2b;
@@ -411,7 +411,7 @@ a {
 
 .gallery-thumbs {
   display: none;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 10px;
   margin-top: 12px;
 }
@@ -586,8 +586,8 @@ a {
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  background: linear-gradient(145deg, #4f3025 0%, #341e16 100%);
-  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.18);
+  background: linear-gradient(145deg, #3c3c3f 0%, #1d1d1f 100%);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.16);
 }
 
 .swatch-note {
@@ -884,12 +884,12 @@ a {
 }
 
 /* ==========================================================================
-   Manifesto Band (Deep Chocolate Editorial Contrast)
+   Manifesto Band (Washed Charcoal Editorial Contrast)
    ========================================================================== */
 
 .manifesto-band {
   background:
-    radial-gradient(ellipse 80% 70% at 15% 15%, rgba(96, 58, 43, 0.36), transparent 60%),
+    radial-gradient(ellipse 80% 70% at 15% 15%, rgba(168, 148, 122, 0.16), transparent 60%),
     var(--choco-deep);
   color: #f4ece3;
   padding: 58px 20px;

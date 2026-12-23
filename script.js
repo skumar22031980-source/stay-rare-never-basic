@@ -10,19 +10,18 @@ const STORE_CONFIG = {
   brandName: "STAY RARE. NEVER BASIC.",
   shortBrand: "STAY RARE.",
   orderPrefix: "SRNB",
-  productName: "Oversized Chocolate-Brown Tee",
-  colorName: "Rich Chocolate Brown",
+  productName: "Oversized Graphic Tee — Washed Charcoal",
+  colorName: "Washed Charcoal Black",
   price: 599,
   mrp: 1199,
   codFee: 0, // Set to e.g. 49 to charge a COD handling fee
   maxQty: 10,
 
-  // Replace these 4 files in /assets/ with your own product photos (keep filenames or update paths here)
+  // Your real uploaded product photos in /assets/ (replace files or update paths here)
   images: [
-    { src: "assets/tee-front.jpg", alt: "STAY RARE oversized chocolate-brown tee — front view" },
-    { src: "assets/tee-back.jpg", alt: "STAY RARE oversized chocolate-brown tee — back drop-shoulder view" },
-    { src: "assets/tee-flatlay.jpg", alt: "STAY RARE oversized chocolate-brown tee — flat lay view" },
-    { src: "assets/tee-detail.jpg", alt: "STAY RARE oversized chocolate-brown tee — 240 GSM collar detail" },
+    { src: "assets/tee-model.jpg", alt: "STAY RARE. NEVER BASIC. oversized washed charcoal tee worn on model" },
+    { src: "assets/tee-flatlay.jpg", alt: "STAY RARE. NEVER BASIC. oversized washed charcoal tee flat lay" },
+    { src: "assets/tee-detail.jpg", alt: "STAY RARE. NEVER BASIC. cream varsity graphic print and ribbed collar close-up" },
   ],
 
   // Leave blank to use the built-in interactive demo payment preview.
@@ -536,7 +535,7 @@ async function launchRazorpay(orderDraft) {
         quantity: String(orderDraft.quantity),
         address: `${orderDraft.customer.address}, ${orderDraft.customer.city} - ${orderDraft.customer.pincode}`,
       },
-      theme: { color: "#231612" },
+      theme: { color: "#1f1f21" },
       handler: (response) => {
         finalizeOrder({
           ...orderDraft,
@@ -670,7 +669,7 @@ function finalizeOrder(order) {
   // Populate confirmation receipt
   $("checkout-heading").textContent = "Order Confirmed";
   $("confirm-order-id").textContent = fullOrder.id;
-  $("confirm-item").textContent = `Chocolate Tee · ${fullOrder.size} × ${fullOrder.quantity}`;
+  $("confirm-item").textContent = `Stay Rare Tee · ${fullOrder.size} × ${fullOrder.quantity}`;
   $("confirm-total").textContent = formatINR(fullOrder.total);
   $("confirm-payment").textContent = fullOrder.paymentStatus;
   $("confirm-eta").textContent = fullOrder.eta;
